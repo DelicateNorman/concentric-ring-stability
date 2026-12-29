@@ -1,0 +1,4 @@
+angular equation from second derivatives checked
+force factor and energy checked
+reflection trace checked
+variance identity, radius ratio and concentration integral checked

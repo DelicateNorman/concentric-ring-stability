@@ -1,0 +1,38 @@
+radii [1] amplitude 1.32 signs ++ margin 0.001
+   bounds in millionths 1172062 1172212
+   bounds in millionths 1222 1431
+radii [1] amplitude 1.325 signs +- margin 0.001
+   bounds in millionths 1169698 1169849
+   bounds in millionths -2089 -1879
+radii [1] amplitude 4.95 signs +- margin 0.001
+   bounds in millionths 2057 3532
+   bounds in millionths -956105 -954481
+radii [1] amplitude 4.98 signs -- margin 0.001
+   bounds in millionths -5014 -3526
+   bounds in millionths -959418 -957781
+radii [1, 1000] amplitude 1 signs ++ margin 0.2
+   bounds in millionths 1328638 1329300
+   bounds in millionths 241113 242064
+radii [1, 1000] amplitude 2 signs +- margin 0.2
+   bounds in millionths 882000 884655
+   bounds in millionths -344426 -340983
+radii [1, 1000] amplitude 10 signs -- margin 0.2
+   bounds in millionths -569554 -547613
+   bounds in millionths -1156778 -1139399
+radii [1, 1000] amplitude 40 signs +- margin 0.2
+   bounds in millionths 239454 266788
+   bounds in millionths -337264 -313192
+radii [1, 1000] amplitude 100 signs ++ margin 0.2
+   bounds in millionths 1444754 1451454
+   bounds in millionths 738360 744249
+radii [1, 1000] amplitude 2000 signs +- margin 0.2
+   bounds in millionths 875575 878316
+   bounds in millionths -354230 -350693
+radii [1, 1000] amplitude 6000 signs -- margin 0.2
+   bounds in millionths -240842 -224943
+   bounds in millionths -1066189 -1049142
+rejected 40 1000000 -- 0.01
+rejected 40 1000000 +- 0.5
+rejected 40 1 +- 0.01
+rejected 100 1000000 +- 0.01
+rejected coarse mesh
